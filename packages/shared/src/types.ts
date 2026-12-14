@@ -26,12 +26,16 @@ export interface Activity {
   id: string;
   source: ActivitySource;
   externalId?: string | null;
-  /** ISO 8601 timestamp. */
+  /** ISO 8601 timestamp (UTC when known). */
   startTime: string;
+  /** Local wall-clock start, "YYYY-MM-DD HH:MM:SS". Used to de-duplicate across sources. */
+  startLocal: string;
   activityType: string;
   name?: string | null;
   distanceM: number;
   durationS: number;
+  elevationGainM?: number | null;
+  avgHr?: number | null;
   shoeId?: string | null;
 }
 
@@ -56,4 +60,5 @@ export interface PlannedWorkout {
   workoutType: WorkoutType;
   title: string;
   plannedDistanceM?: number | null;
+  description?: string | null;
 }

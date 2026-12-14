@@ -25,6 +25,7 @@ const run = (over: Partial<Activity>): Activity => ({
   id: Math.random().toString(36),
   source: "manual",
   startTime: "2026-12-14T07:00:00",
+  startLocal: "2026-12-14 07:00:00",
   activityType: "running",
   distanceM: toMeters("mi", 6),
   durationS: 6 * 600,
