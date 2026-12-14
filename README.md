@@ -65,7 +65,8 @@ Sign in on the web app and open **Import data** (`/import`):
 1. Foundation: monorepo, schema, shared logic.
 2. Get data in: Garmin activity export and shoe log import, then the Garmin
    Personal API key for automatic pulls.
-3. Shoes and mileage MVP: shoe dashboard with rotation and retirement alerts,
+3. Shoes and mileage MVP (web: `/`, `/shoes`, `/runs`; mobile: Today and Shoes tabs):
+   shoe dashboard with rotation and retirement alerts,
    weekly mileage against the Sydney Marathon 2027 plan.
 4. Public launch prep: website, privacy policy, Garmin Connect Developer Program
    (Starter) application.
