@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "PJ's Running App",
+  title: "GO Running App",
   description: "Shoe rotation, mileage and marathon training",
 };
 

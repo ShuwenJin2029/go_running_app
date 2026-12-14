@@ -11,7 +11,7 @@ import {
   SHOES_CSV_TEMPLATE,
   type DistanceUnit,
   type ImportIssue,
-} from "@pj/shared";
+} from "@go/shared";
 import { AuthGate } from "@/components/auth-gate";
 import { saveActivities, savePlan, saveShoes } from "@/lib/db";
 import { supabase } from "@/lib/supabase";

@@ -1,4 +1,4 @@
-# PJ's Running App
+# GO Running App
 
 Personal running app: shoe rotation, mileage tracking with Garmin sync, marathon
 training plan execution, and (later) weight and nutrition. Web and mobile clients.
@@ -13,7 +13,7 @@ training plan execution, and (later) weight and nutrition. Web and mobile client
 | Backend | Supabase (Postgres, Auth, Storage) with row level security | `supabase/` |
 
 Distances are stored in meters and durations in seconds; convert only for display
-(`metersTo`, `formatPace` in `@pj/shared`).
+(`metersTo`, `formatPace` in `@go/shared`).
 
 ## Getting started
 

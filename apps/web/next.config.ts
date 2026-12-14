@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  transpilePackages: ["@pj/shared"],
+  transpilePackages: ["@go/shared"],
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {
