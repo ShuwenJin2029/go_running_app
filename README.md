@@ -32,6 +32,23 @@ pnpm dev:web        # http://localhost:3000
 pnpm dev:mobile     # Expo dev server, open in Expo Go
 ```
 
+## Importing your data
+
+Sign in on the web app and open **Import data** (`/import`):
+
+- **Garmin activities CSV:** Garmin Connect (web) → Activities → All Activities → Export CSV.
+  Rows are de-duplicated on the local start time, so re-importing or overlapping
+  exports is safe.
+- **Shoes CSV:** Garmin has no gear export, so fill in the template linked on the
+  page (brand, model, nickname, roles, current distance, retire distance).
+- **Training plan:** download the Plan tab of the Sydney Marathon sheet as CSV.
+  Dates come from Race Date minus Days Out; re-importing replaces the plan.
+- **Garmin sync:** set `GARMIN_PERSONAL_API_KEY` (Garmin Connect → Settings →
+  Personal API Token) and `GARMIN_OWNER_USER_ID` (your Supabase user id) in
+  `apps/web/.env.local`, then click **Sync now**. It pulls from your latest saved
+  activity onward and overwrites CSV rows with the API's exact data, keeping any
+  shoe you assigned.
+
 ## Data model (`supabase/migrations`)
 
 - `profiles`: one per user, preferred unit (mi/km) and time zone.
@@ -45,7 +62,7 @@ pnpm dev:mobile     # Expo dev server, open in Expo Go
 
 ## Roadmap
 
-1. Foundation (this commit): monorepo, schema, shared logic.
+1. Foundation: monorepo, schema, shared logic.
 2. Get data in: Garmin activity export and shoe log import, then the Garmin
    Personal API key for automatic pulls.
 3. Shoes and mileage MVP: shoe dashboard with rotation and retirement alerts,
