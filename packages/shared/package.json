@@ -11,6 +11,10 @@
   },
   "devDependencies": {
     "typescript": "^5.9.0",
-    "vitest": "^4.0.0"
+    "vitest": "^4.0.0",
+    "@supabase/supabase-js": "^2.80.0"
+  },
+  "peerDependencies": {
+    "@supabase/supabase-js": "^2.80.0"
   }
 }

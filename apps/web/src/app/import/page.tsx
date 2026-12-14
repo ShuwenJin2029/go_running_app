@@ -1,7 +1,6 @@
 "use client";
 
 import type { Session } from "@supabase/supabase-js";
-import Link from "next/link";
 import { useState } from "react";
 import {
   formatDistance,
@@ -19,10 +18,7 @@ import { supabase } from "@/lib/supabase";
 export default function ImportPage() {
   return (
     <main className="mx-auto w-full max-w-3xl px-6 py-10">
-      <Link href="/" className="text-sm text-zinc-500 underline">
-        ← Home
-      </Link>
-      <h1 className="mb-6 mt-2 text-2xl font-semibold">Import your data</h1>
+      <h1 className="mb-6 text-2xl font-semibold">Import your data</h1>
       <AuthGate>{(session) => <Importers session={session} />}</AuthGate>
     </main>
   );
