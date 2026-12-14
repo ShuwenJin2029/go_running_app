@@ -1,5 +1,5 @@
 {
-  "name": "pj-running-app",
+  "name": "go-running-app",
   "private": true,
   "packageManager": "pnpm@10.28.0",
   "scripts": {

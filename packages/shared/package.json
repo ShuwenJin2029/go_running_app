@@ -1,5 +1,5 @@
 {
-  "name": "@pj/shared",
+  "name": "@go/shared",
   "version": "0.1.0",
   "private": true,
   "type": "module",

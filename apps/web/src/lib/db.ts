@@ -1,5 +1,5 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
-import type { ImportedActivity, ImportedPlan, ImportedShoe } from "@pj/shared";
+import type { ImportedActivity, ImportedPlan, ImportedShoe } from "@go/shared";
 
 const CHUNK = 500;
 

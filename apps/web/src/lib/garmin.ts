@@ -1,5 +1,5 @@
 import "server-only";
-import { fromGarminApi, type GarminActivitySummary, type ImportedActivity } from "@pj/shared";
+import { fromGarminApi, type GarminActivitySummary, type ImportedActivity } from "@go/shared";
 
 // Garmin Connect Personal API: https://developer.garmin.com/gc-developer-program/personal/personal-api
 const BASE_URL = "https://personal.connectapi.garmin.com";
